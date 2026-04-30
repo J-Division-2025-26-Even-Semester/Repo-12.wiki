@@ -2,6 +2,8 @@ Circuit Diagram:
 
 ![alt](url)
 <img width="1536" height="1024" alt="Circuit diagram" src="https://github.com/user-attachments/assets/14e33963-02b6-424b-b3ae-9e429f51df64" />
+<img width="1536" height="1024" alt="hand drawn cd" src="https://github.com/user-attachments/assets/5694c8b4-4c6c-4910-96db-f627b0ccf2f0" />
+
 
 Flow Chart:
 
