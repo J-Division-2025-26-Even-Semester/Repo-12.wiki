@@ -32,15 +32,13 @@ Flow Chart:
 
 <img width="681" height="460" alt="WhatsApp Image 2026-04-30 at 1 52 17 PM" src="https://github.com/user-attachments/assets/6d784998-184f-4d3f-a33b-1d657d1171a7" />
 
-<img width="1128" height="748" alt="WhatsApp Image 2026-04-30 at 1 51 28 PM" src="https://github.com/user-attachments/assets/bacbe931-9883-495a-b114-f260559b30f6" />
-
 <img width="513" height="198" alt="WhatsApp Image 2026-04-30 at 1 54 45 PM" src="https://github.com/user-attachments/assets/358c3736-b78f-4d51-9c0c-f872a6d7d046" />
 
 <img width="711" height="680" alt="WhatsApp Image 2026-04-30 at 1 54 24 PM" src="https://github.com/user-attachments/assets/c3563fae-dc13-4ef0-81f6-d8c47d42591f" />
 
 
+Assembly of Parts:
 
 
-
-
+<img width="1128" height="748" alt="WhatsApp Image 2026-04-30 at 1 51 28 PM" src="https://github.com/user-attachments/assets/bacbe931-9883-495a-b114-f260559b30f6" />
 
