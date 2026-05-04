@@ -34,9 +34,12 @@ https://drive.google.com/file/d/10owBKPiG7z7ohQWhGkZ62G2tpHcF1-Jp/view?usp=shari
 
 <img width="711" height="680" alt="WhatsApp Image 2026-04-30 at 1 54 24 PM" src="https://github.com/user-attachments/assets/c3563fae-dc13-4ef0-81f6-d8c47d42591f" />
 
+<img width="252" height="227" alt="WhatsApp Image 2026-05-04 at 11 01 49 AM" src="https://github.com/user-attachments/assets/351883fe-5489-485e-811e-a8e3c023bda3" />
+
 
 Assembly of Parts:
 
 
-<img width="1128" height="748" alt="WhatsApp Image 2026-04-30 at 1 51 28 PM" src="https://github.com/user-attachments/assets/bacbe931-9883-495a-b114-f260559b30f6" />
+<img width="648" height="691" alt="WhatsApp Image 2026-05-04 at 10 57 04 AM" src="https://github.com/user-attachments/assets/a6e47fb9-362c-47ba-b75e-bbd6c4d654a4" />
+
 
