@@ -1,18 +1,16 @@
 Circuit Diagram:
 
-![alt](url)
-<img width="1536" height="1024" alt="Circuit diagram" src="https://github.com/user-attachments/assets/14e33963-02b6-424b-b3ae-9e429f51df64" />
-<img width="1536" height="1024" alt="hand drawn cd" src="https://github.com/user-attachments/assets/5694c8b4-4c6c-4910-96db-f627b0ccf2f0" />
 
+<img width="1176" height="664" alt="WhatsApp Image 2026-05-03 at 9 13 57 PM" src="https://github.com/user-attachments/assets/a96cbfc0-9b28-4e1a-85c9-19dfd4b9f893" />
 
 Flow Chart:
 
-![alt](url)
-<img width="1024" height="1536" alt="fc" src="https://github.com/user-attachments/assets/b099c200-edd7-4058-a412-ff340f9111f5" />
+
+https://drive.google.com/file/d/10owBKPiG7z7ohQWhGkZ62G2tpHcF1-Jp/view?usp=sharing
 
 2D Part Drawings:
 
-![alt](url)
+
 <img width="1280" height="960" alt="WhatsApp Image 2026-04-30 at 1 48 00 PM" src="https://github.com/user-attachments/assets/c3c0818b-b61f-4499-aabf-72a650c27bf3" />
 <img width="960" height="1280" alt="WhatsApp Image 2026-04-30 at 1 48 05 PM" src="https://github.com/user-attachments/assets/fc4c7916-b195-4010-a8b0-009d3b253842" />
 <img width="960" height="1280" alt="WhatsApp Image 2026-04-30 at 1 48 06 PM" src="https://github.com/user-attachments/assets/1478d38c-9292-4ab4-abc1-5dd2e0b4c3d0" />
